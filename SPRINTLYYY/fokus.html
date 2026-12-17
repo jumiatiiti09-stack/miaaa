@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sprintly: aplikasi produktivitas belajar untuk mencatat tugas, fokus dengan timer, dan memantau statistik." />
+  <title>Fokus - Sprintly</title>
+  <link rel="icon" href="assets/avatar.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="fokus">
+  <div class="app-container">
+    <div class="main-content-area">
+      <main class="page-view">
+        <header class="page-header-row">
+          <div class="page-intro">
+            <h2>Fokus</h2>
+            <p>Satu sesi, satu tujuan. Istirahat juga bagian dari belajar.</p>
+          </div>
+        </header>
+
+        <section class="card focus-card">
+          <div class="mode-switcher" role="group" aria-label="Mode timer">
+            <button type="button" class="mode-btn active" id="mode-fokus">Fokus</button>
+            <button type="button" class="mode-btn" id="mode-istirahat">Istirahat</button>
+          </div>
+
+          <div class="timer-circle-wrapper">
+            <svg class="timer-svg" viewBox="0 0 220 220" aria-hidden="true">
+              <circle class="timer-bg" cx="110" cy="110" r="98"></circle>
+              <circle class="timer-progress" id="timer-ring" cx="110" cy="110" r="98"></circle>
+            </svg>
+            <div class="timer-display" id="timer-text" role="timer" aria-live="off">25:00</div>
+          </div>
+
+          <div class="timer-controls">
+            <button type="button" class="btn-primary" id="btn-timer-start">Mulai</button>
+            <button type="button" class="btn-secondary" id="btn-timer-reset">Atur ulang</button>
+          </div>
+
+          <label class="sr-only" for="focus-task-select">Tugas yang dikerjakan</label>
+          <select id="focus-task-select" class="input-field select-full">
+            <option value="">Tanpa tugas tertentu</option>
+          </select>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

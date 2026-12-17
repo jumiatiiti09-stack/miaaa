@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sprintly: aplikasi produktivitas belajar untuk mencatat tugas, fokus dengan timer, dan memantau statistik." />
+  <title>Pengaturan - Sprintly</title>
+  <link rel="icon" href="assets/avatar.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="pengaturan">
+  <div class="app-container">
+    <div class="main-content-area">
+      <main class="page-view">
+        <header class="page-header-row">
+          <div class="page-intro">
+            <h2>Pengaturan</h2>
+            <p>Sesuaikan Sprintly dengan gayamu.</p>
+          </div>
+        </header>
+
+        <section class="card settings-card">
+          <div class="setting-row">
+            <label for="btn-avatar-pick">Foto profil</label>
+            <div class="avatar-control">
+              <img id="avatar-preview" class="avatar-preview" src="assets/avatar.svg" alt="Foto profil" />
+              <button type="button" class="btn-secondary" id="btn-avatar-pick">Ganti</button>
+              <button type="button" class="btn-secondary" id="btn-avatar-reset">Hapus</button>
+              <input type="file" id="set-avatar" accept="image/*" hidden />
+            </div>
+          </div>
+          <p class="form-error" id="avatar-error" role="alert"></p>
+          <div class="setting-row">
+            <label for="set-username">Nama panggilan</label>
+            <input type="text" id="set-username" class="setting-input" maxlength="30" />
+          </div>
+          <div class="setting-row">
+            <label for="set-focus-dur">Durasi fokus (menit)</label>
+            <input type="number" id="set-focus-dur" class="setting-input" min="1" max="120" />
+          </div>
+          <div class="setting-row">
+            <label for="set-break-dur">Durasi istirahat (menit)</label>
+            <input type="number" id="set-break-dur" class="setting-input" min="1" max="60" />
+          </div>
+          <div class="setting-row">
+            <label for="set-theme">Tema</label>
+            <select id="set-theme" class="setting-input">
+              <option value="system">Ikuti perangkat</option>
+              <option value="light">Terang</option>
+              <option value="dark">Gelap</option>
+            </select>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

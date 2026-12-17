@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sprintly: aplikasi produktivitas belajar untuk mencatat tugas, fokus dengan timer, dan memantau statistik." />
+  <title>Tugas - Sprintly</title>
+  <link rel="icon" href="assets/avatar.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="tugas">
+  <div class="app-container">
+    <div class="main-content-area">
+      <main class="page-view">
+        <header class="page-header-row">
+          <div class="page-intro">
+            <h2>Tugas</h2>
+            <p>Catat, urutkan, dan selesaikan satu per satu.</p>
+          </div>
+        </header>
+
+        <form class="card form-card" id="task-form" novalidate>
+          <label class="sr-only" for="input-task-title">Judul tugas</label>
+          <input type="text" id="input-task-title" class="input-field" placeholder="Judul tugas baru" maxlength="100" />
+          <div class="form-row-2">
+            <label class="sr-only" for="input-task-subject">Mata pelajaran</label>
+            <input type="text" id="input-task-subject" class="input-field" placeholder="Mata pelajaran" maxlength="40" />
+            <label class="sr-only" for="input-task-date">Tenggat</label>
+            <input type="date" id="input-task-date" class="input-field" />
+          </div>
+          <div class="form-row-2">
+            <label class="sr-only" for="input-task-priority">Prioritas</label>
+            <select id="input-task-priority" class="input-field">
+              <option value="Tinggi">Tinggi</option>
+              <option value="Sedang" selected>Sedang</option>
+              <option value="Rendah">Rendah</option>
+            </select>
+            <button type="submit" id="btn-add-task" class="btn-primary">Tambah</button>
+          </div>
+          <p class="form-error" id="task-error" role="alert"></p>
+        </form>
+
+        <nav class="filter-bar" aria-label="Filter tugas">
+          <div class="filter-pills">
+            <button type="button" class="pill active" data-filter="semua" aria-pressed="true">Semua</button>
+            <button type="button" class="pill" data-filter="aktif" aria-pressed="false">Aktif</button>
+            <button type="button" class="pill" data-filter="selesai" aria-pressed="false">Selesai</button>
+          </div>
+        </nav>
+
+        <section class="card list-card">
+          <div id="full-task-list" class="task-list"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

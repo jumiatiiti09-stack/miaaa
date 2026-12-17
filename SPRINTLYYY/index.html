@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sprintly: aplikasi produktivitas belajar untuk mencatat tugas, fokus dengan timer, dan memantau statistik." />
+  <title>Dashboard - Sprintly</title>
+  <link rel="icon" href="assets/avatar.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="index" data-logout="true">
+  <div class="app-container">
+    <div class="main-content-area">
+      <main class="page-view">
+        <header class="page-header-row">
+          <div class="page-intro">
+            <h2><span id="greeting">Halo</span>, <span id="display-username">Pelajar</span> 👋</h2>
+            <p>Ini ringkasan belajarmu hari ini.</p>
+          </div>
+          <button type="button" class="btn-logout desktop-logout-btn" data-action="logout"><i data-lucide="log-out"></i><span>Log Out</span></button>
+        </header>
+
+        <section class="stats-grid-3" aria-label="Ringkasan">
+          <article class="card stat-mini">
+            <div class="stat-val" id="dash-active-tasks">0</div>
+            <div class="stat-label">Tugas aktif</div>
+          </article>
+          <article class="card stat-mini">
+            <div class="stat-val"><span id="dash-focus-mins">0</span> <small>menit</small></div>
+            <div class="stat-label">Fokus hari ini</div>
+          </article>
+          <article class="card stat-mini">
+            <div class="stat-val"><span id="dash-streak">0</span> 🔥</div>
+            <div class="stat-label">Hari beruntun</div>
+          </article>
+        </section>
+
+        <section class="card progress-card">
+          <div class="card-title-sm">Progres tugas</div>
+          <div class="progress-text" id="dash-progress-text">0 dari 0 tugas selesai (0%)</div>
+          <div class="progress-bar-bg" role="progressbar" aria-label="Progres tugas" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="dash-progress-bar">
+            <div class="progress-bar-fill" id="dash-progress-fill" style="width: 0%;"></div>
+          </div>
+        </section>
+
+        <section class="card upcoming-card">
+          <div class="card-header-row">
+            <h3>Tenggat terdekat</h3>
+            <a class="link-btn" href="tugas.html">Lihat semua →</a>
+          </div>
+          <div id="dashboard-task-list" class="task-list"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

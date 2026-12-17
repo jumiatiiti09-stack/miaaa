@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sprintly: aplikasi produktivitas belajar untuk mencatat tugas, fokus dengan timer, dan memantau statistik." />
+  <title>Statistik - Sprintly</title>
+  <link rel="icon" href="assets/avatar.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="statistik">
+  <div class="app-container">
+    <div class="main-content-area">
+      <main class="page-view">
+        <header class="page-header-row">
+          <div class="page-intro">
+            <h2>Statistik</h2>
+            <p>Lihat seberapa jauh kamu sudah melangkah.</p>
+          </div>
+        </header>
+
+        <section class="stats-grid-3" aria-label="Ringkasan">
+          <article class="card stat-mini">
+            <div class="stat-val" id="stat-total-time">0j 0m</div>
+            <div class="stat-label">Total waktu fokus</div>
+          </article>
+          <article class="card stat-mini">
+            <div class="stat-val" id="stat-completed-tasks">0</div>
+            <div class="stat-label">Tugas selesai</div>
+          </article>
+          <article class="card stat-mini">
+            <div class="stat-val"><span id="stat-streak">0</span> 🔥</div>
+            <div class="stat-label">Hari beruntun</div>
+          </article>
+        </section>
+
+        <section class="card chart-card">
+          <div class="card-title-sm">Menit fokus, 7 hari terakhir</div>
+          <div class="bar-chart" id="focus-chart" role="img" aria-label="Grafik batang menit fokus 7 hari terakhir"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
